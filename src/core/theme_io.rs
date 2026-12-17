@@ -32,6 +32,13 @@ pub fn generate_theme_txt(config: &ThemeConfig) -> String {
     out.push_str(&format!("title-font: \"{}\"\n", font_spec));
     out.push_str("terminal-box: \"terminal_box_*.png\"\n");
     out.push_str(&format!("terminal-font: \"{}\"\n\n", font_spec));
+    out.push_str(&format!("terminal-left: {}", "0%"));
+    out.push_str(&format!("terminal-top: {}", "0%"));
+    out.push_str(&format!("terminal-width: {}", "100%"));
+    out.push_str(&format!("terminal-height: {}", "100%"));
+    out.push_str(&format!("terminal-border: {}", "0"));
+
+    out.push_str("\n");
 
     // Boot menu component
     let m = &config.boot_menu;
